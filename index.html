@@ -208,15 +208,23 @@ footer{background:#121317;color:#9aa0a8;text-align:center;padding:22px 20px 92px
 <p style="margin-top:16px"><a href="https://www.facebook.com/profile.php?id=61579611831725" target="_blank" rel="noopener">Facebook</a> &nbsp;·&nbsp; <a href="https://www.oferteo.pl/patryk-majkut/firma/6895723" target="_blank" rel="noopener">Oferteo — opinie i wycena</a></p>
 </div>
 <div>
-<form action="https://formsubmit.co/majkutuslugiziemne@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="Zapytanie ze strony majkut-uslugi.com">
-<input type="hidden" name="_captcha" value="false">
-<input type="text" name="Imię" placeholder="Imię" required>
-<input type="tel" name="Telefon" placeholder="Telefon">
-<input type="email" name="E-mail" placeholder="E-mail" required>
-<textarea name="Wiadomość" placeholder="Wiadomość — opisz, co jest do zrobienia i gdzie" rows="4" required></textarea>
-<button type="submit">Wyślij zapytanie</button>
+<form id="zapytanie">
+<input type="text" id="f-imie" placeholder="Imię" required>
+<input type="tel" id="f-telefon" placeholder="Telefon">
+<textarea id="f-wiadomosc" placeholder="Wiadomość — opisz, co jest do zrobienia i gdzie" rows="4" required></textarea>
+<button type="submit">Wyślij przez WhatsApp</button>
+<p style="font-size:.9rem;color:#b9bec6">Formularz otworzy WhatsApp z gotową wiadomością. Wolisz e-mail? Napisz na <a href="mailto:majkutuslugiziemne@gmail.com?subject=Zapytanie%20ze%20strony%20majkut-uslugi.com">majkutuslugiziemne@gmail.com</a>.</p>
 </form>
+<script>
+document.getElementById('zapytanie').addEventListener('submit',function(e){
+e.preventDefault();
+var t='Dzień dobry, tu '+document.getElementById('f-imie').value+'. ';
+var tel=document.getElementById('f-telefon').value;
+if(tel)t+='Mój telefon: '+tel+'. ';
+t+=document.getElementById('f-wiadomosc').value;
+window.open('https://wa.me/48785470812?text='+encodeURIComponent(t),'_blank');
+});
+</script>
 </div>
 </div>
 </div></section>
