@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Usługi ziemne, przyłącza wod-kan, kostka brukowa | Zielona Góra MAJKUT</title>
+<meta name="description" content="Kompleksowe usługi ziemne, przyłącza wod-kan, kostka brukowa i kratka ażurowa, drogi z kruszywa, trawniki z rolki, balustrady i ogrodzenia, usługi ładowarką Komatsu WA70. Zielona Góra i okolice (+30 km). Tel. 785 470 812.">
+<meta property="og:title" content="Majkut — usługi ziemne, przyłącza wod-kan i kostka brukowa">
+<meta property="og:description" content="Zielona Góra i okolice (+30 km). Tel. 785 470 812.">
+<meta property="og:image" content="https://majkut-uslugi.com/img/podjazd.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/logo-koparka.jpg">
+<style>
+:root{--dark:#191b1f;--dark2:#22252b;--yellow:#f5b301;--light:#f5f5f2;--muted:#5b5f66;--line:#e5e3dc}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--dark);line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1140px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(25,27,31,.97);color:#fff;z-index:20}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.3rem;letter-spacing:.07em;text-decoration:none}
+.logo img{height:42px;width:42px;object-fit:cover;border-radius:50%}
+.logo span{color:var(--yellow)}
+nav{display:flex;gap:20px;font-size:.95rem}
+nav a{text-decoration:none;color:#d8dade}
+nav a:hover{color:var(--yellow)}
+.call{background:var(--yellow);color:#111!important;font-weight:800;padding:10px 16px;border-radius:8px;white-space:nowrap}
+@media(max-width:820px){nav a:not(.call){display:none}}
+.hero{position:relative;color:#fff;background:var(--dark)}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+.hero .wrap{position:relative;padding:110px 20px 90px}
+.kicker{color:var(--yellow);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;margin-bottom:14px}
+.hero h1{font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.12;max-width:860px}
+.hero .sub{font-size:clamp(1.02rem,2.4vw,1.25rem);max-width:720px;margin:18px 0 8px;color:#eceef0}
+.hero .area{color:#cfd3d8;margin-bottom:30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--yellow);color:#111;font-weight:800;font-size:1.05rem;text-decoration:none;padding:14px 26px;border-radius:10px}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.trust{background:var(--dark2);color:#fff}
+.trust .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;padding:22px 20px}
+.trust div{padding-left:22px;position:relative;font-weight:600}
+.trust div::before{content:"✓";position:absolute;left:0;color:var(--yellow);font-weight:800}
+section{padding:64px 0}
+section.alt{background:var(--light)}
+h2{font-size:clamp(1.55rem,3.4vw,2.1rem);line-height:1.2;margin-bottom:14px;max-width:820px}
+h2::after{content:"";display:block;width:58px;height:4px;background:var(--yellow);margin-top:12px;border-radius:2px}
+.lead{font-size:1.07rem;max-width:840px;color:#33373d}
+.lead+p{margin-top:12px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:16px;margin-top:30px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.svc .num{color:var(--yellow);font-weight:800;font-size:.9rem;letter-spacing:.1em}
+.svc h3{margin:6px 0 8px;font-size:1.12rem}
+.svc p{color:var(--muted);font-size:.96rem}
+.svc a{display:inline-block;margin-top:14px;font-weight:700;text-decoration:none;color:#8a6400}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:30px}
+.gallery figure{position:relative;border-radius:14px;overflow:hidden}
+.gallery img{width:100%;height:250px;object-fit:cover;display:block}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff;padding:34px 16px 12px;font-weight:600;font-size:.95rem}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px;align-items:center}
+.split img{width:100%;height:100%;min-height:300px;object-fit:cover;border-radius:16px}
+.sets{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:30px}
+.set{background:var(--dark);color:#fff;border-radius:14px;padding:24px}
+.set h3{color:var(--yellow);margin-bottom:10px}
+.set ul{list-style:none}
+.set li{padding:5px 0 5px 20px;position:relative;color:#e3e5e8}
+.set li::before{content:"—";position:absolute;left:0;color:var(--yellow)}
+.set p{margin-top:12px;color:#b9bec6;font-size:.94rem}
+.machines{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:30px}
+.machine{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.machine img{width:100%;height:230px;object-fit:cover;display:block}
+.machine div{padding:20px}
+.machine p{color:var(--muted);font-size:.96rem}
+details{border-bottom:1px solid var(--line);padding:16px 2px;max-width:860px}
+summary{font-weight:700;cursor:pointer;font-size:1.03rem}
+details p{color:var(--muted);margin-top:8px}
+.contact{background:var(--dark);color:#fff}
+.contact .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:40px}
+.contact a{color:var(--yellow);text-decoration:none}
+.phone{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800}
+.contact p{margin:7px 0;color:#dfe2e6}
+form{display:grid;gap:10px}
+input,textarea{width:100%;padding:13px;border:1px solid #444;border-radius:9px;background:#26292f;color:#fff;font:inherit}
+button{background:var(--yellow);border:0;color:#111;font-weight:800;padding:14px;border-radius:9px;cursor:pointer;font:inherit}
+footer{background:#121317;color:#9aa0a8;text-align:center;padding:22px 20px 92px;font-size:.9rem}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:none;z-index:30}
+.sticky a{flex:1;text-align:center;padding:16px;font-weight:800;text-decoration:none}
+.sticky .tel{background:var(--yellow);color:#111}
+.sticky .wa{background:#1faa55;color:#fff}
+@media(max-width:720px){.sticky{display:flex}section{padding:48px 0}.hero .wrap{padding:76px 20px 64px}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#"><img src="img/logo-koparka.jpg" alt="Majkut">MAJKUT<span>.</span></a>
+<nav>
+<a href="#uslugi">Usługi</a><a href="#realizacje">Realizacje</a><a href="#maszyny">Maszyny</a><a href="#kontakt">Kontakt</a>
+<a class="call" href="tel:+48785470812">785 470 812</a>
+</nav>
+</div></header>
+
+<div class="hero">
+<img class="bg" src="img/podjazd.jpg" alt="">
+<div class="wrap">
+<p class="kicker">Usługi ziemne i brukarskie</p>
+<h1>Od przygotowania działki po gotową nawierzchnię — jednym wykonawcą</h1>
+<p class="sub">Wykopy, przyłącza wod-kan, kostka brukowa, trawniki z rolki i prace ładowarką. Dla klientów prywatnych i firm.</p>
+<p class="area">Zielona Góra i okolice (+30 km)</p>
+<div class="cta">
+<a class="btn" href="tel:+48785470812">Zadzwoń: 785 470 812</a>
+<a class="btn ghost" href="#kontakt">Zapytaj o wycenę</a>
+</div>
+</div>
+</div>
+
+<div class="trust"><div class="wrap">
+<div>Własna ładowarka Komatsu WA70</div>
+<div>Klienci prywatni i firmy</div>
+<div>Kilka prac, jeden wykonawca</div>
+<div>Rezerwujemy terminy na wiosnę</div>
+</div></div>
+
+<section><div class="wrap">
+<h2>Kompleksowe usługi ziemne i brukarskie własnym sprzętem</h2>
+<p class="lead">Firma Majkut wykonuje usługi ziemne na terenie Zielonej Góry i okolic (+30 km). Robimy wykopy pod fundamenty i instalacje, przyłącza wodociągowe i kanalizacyjne, niwelację terenu, układamy kostkę brukową i kratkę ażurową, budujemy drogi i wjazdy z kruszywa, zakładamy trawniki z rolki z systemami nawadniania oraz montujemy balustrady i ogrodzenia.</p>
+<p class="lead">Łączymy kilka etapów w jednym zleceniu — od wykopu i przygotowania podłoża po gotowy podjazd, taras czy trawnik. Dzięki temu nie musisz koordynować kilku ekip.</p>
+</div></section>
+
+<section class="alt" id="uslugi"><div class="wrap">
+<p class="kicker">Zakres prac</p>
+<h2>W czym możemy pomóc?</h2>
+<div class="services">
+<div class="svc"><div class="num">01</div><h3>Roboty ziemne</h3><p>Wykopy pod fundamenty i instalacje, niwelacja i wyrównanie terenu, odwodnienia.</p><a href="#kontakt">Zapytaj o termin →</a></div>
+<div class="svc"><div class="num">02</div><h3>Przyłącza wod-kan</h3><p>Przyłącza wodociągowe i kanalizacyjne — wykop, ułożenie i zasypanie.</p><a href="#kontakt">Zapytaj o termin →</a></div>
+<div class="svc"><div class="num">03</div><h3>Kostka brukowa i kratka ażurowa</h3><p>Podjazdy, tarasy, chodniki i place — z przygotowaniem podbudowy.</p><a href="#kontakt">Zapytaj o termin →</a></div>
+<div class="svc"><div class="num">04</div><h3>Drogi i wjazdy z kruszywa</h3><p>Utwardzanie dróg dojazdowych i wjazdów na posesję.</p><a href="#kontakt">Zapytaj o termin →</a></div>
+<div class="svc"><div class="num">05</div><h3>Trawniki z rolki</h3><p>Zakładanie trawników wraz z systemami nawadniania.</p><a href="#kontakt">Zapytaj o termin →</a></div>
+<div class="svc"><div class="num">06</div><h3>Balustrady i ogrodzenia</h3><p>Montaż balustrad i ogrodzeń.</p><a href="#kontakt">Zapytaj o termin →</a></div>
+<div class="svc"><div class="num">07</div><h3>Usługi ładowarką Komatsu WA70</h3><p>Załadunek i prace własną ładowarką — dla klientów prywatnych i firm.</p><a href="#kontakt">Zapytaj o termin →</a></div>
+</div>
+</div></section>
+
+<section id="realizacje"><div class="wrap">
+<p class="kicker">Wybrane prace</p>
+<h2>Realizacje</h2>
+<p class="lead">Zdjęcia z naszych robót — podjazdy i tarasy z kostki, wykopy pod fundamenty i przyłącza, niwelacja działek oraz prace ładowarką.</p>
+<div class="gallery">
+<figure><img src="img/podjazd.jpg" alt="Podjazd z kostki brukowej" loading="lazy"><figcaption>Podjazd z kostki brukowej</figcaption></figure>
+<figure><img src="img/kostka.jpg" alt="Kostka brukowa z odwodnieniem liniowym" loading="lazy"><figcaption>Kostka z odwodnieniem liniowym</figcaption></figure>
+<figure><img src="img/koparka.jpg" alt="Wykop pod fundamenty" loading="lazy"><figcaption>Wykop pod fundamenty</figcaption></figure>
+<figure><img src="img/przylacze.jpg" alt="Przyłącze wod-kan" loading="lazy"><figcaption>Przyłącze wod-kan</figcaption></figure>
+<figure><img src="img/niwelacja.jpg" alt="Niwelacja działki" loading="lazy"><figcaption>Niwelacja działki</figcaption></figure>
+<figure><img src="img/taras.jpg" alt="Taras ze schodami z kostki" loading="lazy"><figcaption>Taras ze schodami</figcaption></figure>
+<figure><img src="img/ladowarka.jpg" alt="Ładowarka Komatsu WA70" loading="lazy"><figcaption>Ładowarka Komatsu WA70</figcaption></figure>
+</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<p class="kicker">Przykładowe zestawy</p>
+<h2>Kilka prac, jeden wykonawca</h2>
+<p class="lead">Mniej koordynacji między oddzielnymi usługami — łączymy etapy, które zwykle robią różne ekipy.</p>
+<div class="sets">
+<div class="set"><h3>Nowa działka</h3><ul><li>niwelacja i wyrównanie terenu</li><li>wykopy pod fundamenty i instalacje</li><li>przyłącza wod-kan</li></ul><p>Działka przygotowana pod budowę w jednym zleceniu.</p></div>
+<div class="set"><h3>Podjazd i otoczenie domu</h3><ul><li>przygotowanie podbudowy</li><li>kostka brukowa lub kratka ażurowa</li><li>odwodnienie liniowe</li></ul><p>Gotowy wjazd, chodnik i taras bez szukania drugiej ekipy.</p></div>
+<div class="set"><h3>Zielony ogród</h3><ul><li>wyrównanie terenu</li><li>system nawadniania</li><li>trawnik z rolki</li></ul><p>Od gołej ziemi do gotowego trawnika.</p></div>
+</div>
+</div></section>
+
+<section id="maszyny"><div class="wrap">
+<p class="kicker">Sprzęt</p>
+<h2>Nasze maszyny</h2>
+<div class="machines">
+<div class="machine"><img src="img/ladowarka.jpg" alt="Ładowarka Komatsu WA70" loading="lazy"><div><h3>Ładowarka Komatsu WA70</h3><p>Własna ładowarka do załadunku i prac ziemnych. Świadczymy też usługi ładowarką dla firm i klientów prywatnych.</p></div></div>
+<div class="machine"><img src="img/koparka.jpg" alt="Koparka przy wykopie" loading="lazy"><div><h3>Sprzęt do wykopów</h3><p>Wykopy pod fundamenty, instalacje i przyłącza — dobieramy sprzęt do warunków terenu i skali zadania.</p></div></div>
+</div>
+</div></section>
+
+<section class="alt"><div class="wrap split">
+<div>
+<p class="kicker">Dlaczego Majkut</p>
+<h2>Budujesz dom albo inwestycję?</h2>
+<p class="lead">Zadzwoń po wycenę i wolne terminy. Rezerwujemy terminy na wiosnę — im wcześniej się odezwiesz, tym większy wybór dat.</p>
+<p class="lead">Do wyceny najszybciej pomoże: lokalizacja, zakres prac, zdjęcia działki i planowany termin.</p>
+<p style="margin-top:22px"><a class="btn" href="tel:+48785470812">Zadzwoń: 785 470 812</a></p>
+</div>
+<img src="img/niwelacja.jpg" alt="Przygotowanie działki" loading="lazy">
+</div></section>
+
+<section><div class="wrap">
+<h2>Najczęstsze pytania</h2>
+<details><summary>Na jakim terenie działacie?</summary><p>Zielona Góra i okolice do 30 km. Przy większych zleceniach zadzwoń — ustalimy indywidualnie.</p></details>
+<details><summary>Czy robicie tylko wykopy?</summary><p>Nie — łączymy wykopy z przyłączami wod-kan, niwelacją, kostką brukową, drogami z kruszywa i trawnikami z rolki, więc kilka etapów zamkniesz u jednego wykonawcy.</p></details>
+<details><summary>Czy można zamówić samą ładowarkę?</summary><p>Tak, świadczymy usługi własną ładowarką Komatsu WA70 — zadzwoń i opisz zadanie.</p></details>
+<details><summary>Co przyspieszy wycenę?</summary><p>Lokalizacja, zakres prac, zdjęcia działki lub projektu oraz planowany termin.</p></details>
+<details><summary>Kiedy są wolne terminy?</summary><p>Rezerwujemy terminy na wiosnę. Zadzwoń pod 785 470 812 po aktualne daty.</p></details>
+</div></section>
+
+<section class="contact" id="kontakt"><div class="wrap">
+<p class="kicker">Kontakt</p>
+<h2>Masz realizację, w której możemy pomóc?</h2>
+<div class="grid">
+<div>
+<p class="phone"><a href="tel:+48785470812">785 470 812</a></p>
+<p>Jeśli telefon jest zajęty, napisz na <a href="https://wa.me/48785470812" target="_blank" rel="noopener">WhatsApp</a> albo wyślij wiadomość z formularza — odezwiemy się.</p>
+<p>E-mail: <a href="mailto:majkutuslugiziemne@gmail.com">majkutuslugiziemne@gmail.com</a></p>
+<p>Obszar działania: Zielona Góra i okolice (+30 km)</p>
+<p>Godziny pracy:<br>poniedziałek–piątek: 7:00–17:00<br>sobota: 7:00–14:00</p>
+<p style="margin-top:16px"><a href="https://www.facebook.com/profile.php?id=61579611831725" target="_blank" rel="noopener">Facebook</a> &nbsp;·&nbsp; <a href="https://www.oferteo.pl/patryk-majkut/firma/6895723" target="_blank" rel="noopener">Oferteo — opinie i wycena</a></p>
+</div>
+<div>
+<form action="https://formsubmit.co/majkutuslugiziemne@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Zapytanie ze strony majkut-uslugi.com">
+<input type="hidden" name="_captcha" value="false">
+<input type="text" name="Imię" placeholder="Imię" required>
+<input type="tel" name="Telefon" placeholder="Telefon">
+<input type="email" name="E-mail" placeholder="E-mail" required>
+<textarea name="Wiadomość" placeholder="Wiadomość — opisz, co jest do zrobienia i gdzie" rows="4" required></textarea>
+<button type="submit">Wyślij zapytanie</button>
+</form>
+</div>
+</div>
+</div></section>
+
+<footer>© Majkut — usługi ziemne i brukarskie · Zielona Góra i okolice (+30 km) · tel. 785 470 812</footer>
+
+<div class="sticky">
+<a class="tel" href="tel:+48785470812">Zadzwoń teraz</a>
+<a class="wa" href="https://wa.me/48785470812" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</body>
+</html>
